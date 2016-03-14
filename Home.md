@@ -11,4 +11,4 @@ A scripted freeware / open source project to store and display video information
  <li>jquery
  <li>json
  <li>html 5 / css / javascript
-</li>
+</ul>
