@@ -1,8 +1,12 @@
 OSVDB - Open Source Video DataBase
 
+<b>Description>
+A scripted freeware / open source project to store and display video information.
+
 <b><u>Tools</u></b>
 <ul>
- <li>civetweb (server)
+ <li>civetweb
+ <li>sqllite3
  <li>php
  <li>jquery
  <li>json
