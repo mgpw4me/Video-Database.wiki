@@ -1,4 +1,4 @@
-<h2>OSVDB - Open Source Video Database</h2>
+<h2>VDOS - Video Database, Open Source</h2>
 
 <u><b>Description</b></u><br />
 A scripted, cross-browser, open source project to collect, store and display video information.
