@@ -1,7 +1,7 @@
 <h2>OSVDB - Open Source Video DataBase</h2>
 
 <u><b>Description</b></u><br>
-A scripted open source project to collect, store and display video information.
+A scripted cross-browser open source project to collect, store and display video information.
 
 <u><b>Features</b></u>
 <ul>
