@@ -6,6 +6,8 @@ A scripted open source project to collect, store and display video information.
 <u><b>Features</b></u>
 <ul>
  <li>Direct conversion from PVD's (Personal Video Database) Firebird database to sqllite
+ <li>Zip file installation
+ <li>Configuration information (ie. language) set from initial run of program, or from the CONFIG menu.
 </ul>
 
 <b><u>Tools</u></b>
