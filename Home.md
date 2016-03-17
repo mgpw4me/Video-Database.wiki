@@ -7,7 +7,7 @@ A scripted, cross-browser, open source project to collect, store and display vid
 <ul>
  <li>Vaporware - at the moment there's NOTHING.
  <li>Zero install (download the VDOS files into a directory)
- <li>Run locally or from USB drive
+ <li>Run locally, from DVD or USB drive
  <li>Use your default web browser
 </ul>
 
