@@ -6,6 +6,7 @@ With a single developer there's limited time to create new features or fix probl
 
 <b>Important Notes</b><br>
 <ul>
- <li>This program has direct access to the database.  If you download an update from anywhere other than here, you take an increased chance of problems.  Any code posted here will be reviewed before being made available.  I'm sorry to say that means some very good code will not be available until I have time to look at it.  Sucks.  Sorry.
+ <li>This program has direct access to the database.  If you download an update from anywhere other than here, you take an increased chance of problems.
+<li>Any code posted here will be reviewed before being made available.  I'm sorry to say that means some very good code will not be available until I have time to look at it.  Sucks.  Sorry.
  <li>As a server, this program can execute system commands (access system files, rename, delete, etc.).  Again, be sure of your source.
 
