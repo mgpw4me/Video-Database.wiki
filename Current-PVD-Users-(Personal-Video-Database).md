@@ -11,3 +11,5 @@ The existing firebird database format will be supported as a legacy, but there a
 <b>Example 4</b> is the grouping of movies (ie. James Bond) under a single header.
 
 <b>Example 5</b> is the run time for a movie.  PVD overwrites the IMDB run time with the actual time of the main movie (see example 2).  Other video files aren't included, and the original run time is lost.  Makes it difficult to know if you have the 'most complete' version of the movie, or what version you have.
+
+<Example 6</b> is a big issue for me.  Languages that have accent characters (umlauts or whatever) don't sort correctly 'Carré Otis' should (in English) be "Carre Otis".  In other languages, it should be sorted to whatever is relevant to that language (possibly making me look a fool, but that's cool).
