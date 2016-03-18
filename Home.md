@@ -16,4 +16,5 @@ A scripted, open source project to collect, store and display video information.
  <li>Civet-Web (or any other web-server; Mongoose & UWamp don't require an install)
  <li>PHP
  <li>JQuery
+ <li>Firebird embedded database client
 </ul>
