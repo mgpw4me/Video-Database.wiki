@@ -8,7 +8,7 @@ The existing firebird database format will be supported as a legacy, but there a
 
 <b>Example 3</b> is the whole TV series issue.  People aren't properly associated with the episodes (no role) and if you optimize the database, it will delete them.
 
-<b>Example 4</b> is the grouping of movies (ie. James Bond) under a single header.  Can't be done.
+<b>Example 4</b> is the grouping of movies (ie. James Bond) under a single header.  Can't be done 'nicely'.
 
 <b>Example 5</b> is the run time for a movie.  PVD overwrites the IMDB run time with the actual time of the main movie (see example 2).  Other video files are ADDED TO the runtime (assuming they are part of a playlist), and the original run time is lost.  Makes it difficult to know if you have the 'most complete' version of the movie, or what version you have.
 
