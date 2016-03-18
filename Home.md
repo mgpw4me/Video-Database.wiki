@@ -17,6 +17,9 @@ A scripted, open source project to collect, store and display video information.
  <li>PHP
  <li>JQuery
  <li>Firebird embedded database client
+  <ul>
+   <li>I'd like to support Sqllite and Mysql "someday" so people on various OS's would have better choices.
+  </ul>
 </ul>
 
 <b><u>Important Notes</u></b>
