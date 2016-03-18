@@ -22,7 +22,7 @@ A scripted, open source project to collect, store and display video information.
 <b><u>Important Notes</u></b>
 <ul>
  <li>This program has direct access to the database.  If you download an update from anywhere other than here, you take an increased chance of problems.
- <li>Any code posted here will be reviewed before being made available as part of the distribution.
+ <li>Any code submitted to the project will be subject to my approval before being made available as part of the distribution.
  <li>Using a server, this program can execute system commands (access system files, rename, delete, etc.).  Again, be sure of your source.
  <li>The code is intended to run on your home computer, not on the internet.  The internet requires much more security than is provided by this program.  That said, you can run this code on the internet, to share with friends and family, but you need to put the code in a password protected directory so only the people you allow will have access.
 </ul>
