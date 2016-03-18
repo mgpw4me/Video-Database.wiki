@@ -5,7 +5,7 @@ A scripted, open source project to collect, store and display video information.
 
 <b><u>Features</u></b>
 <ul>
- <li>Vaporware - at the moment there's NOTHING.
+ <li>Vaporware - at the moment there's NOTHING.  I won't post anything until "it's ready".
  <li>Zero install (download the VDOS files into a directory)
  <li>Run locally, from DVD or USB drive
  <li>Use your default web browser
