@@ -1,9 +1,11 @@
 This project is a way for me to use my (Firebird) database in a more flexible way, regardless of the status of PVD.
 
-<b>Important Notes</b><br>
-<ul>
- <li>This program has direct access to the database.  If you download an update from anywhere other than here, you take an increased chance of problems.
- <li>Any code posted here will be reviewed before being made available as part of the distribution.
- <li>Using a server, this program can execute system commands (access system files, rename, delete, etc.).  Again, be sure of your source.
-</ul>
+The firebird database will be supported as a legacy, but there are things that need to be changed.  
 
+Example 1 is the video resolution.  This is currently stored as "1024X768" as text.  When you sort or group by resolution, the order is incorrect.
+
+Example 2 is the file information.  Each movie has only 1 file association and the first file is used to create the video and audio information.  If you have dvd extras, outtakes, trailers or different cuts (uncut, theatrical, director, etc.) that differ from the main movie, that information is not displayed per file.
+
+Example 3 is the whole TV series issue.  People aren't properly associated with the episodes (no role) and if you optimize the database, it will delete them.
+
+Example 4 is the grouping of movies (ie. James Bond) under a single title.
