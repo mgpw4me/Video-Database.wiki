@@ -19,7 +19,7 @@ A scripted, open source project to collect, store and display video information.
  <li>Firebird embedded database client
 </ul>
 
-<b>Important Notes</b><br>
+<b><u>Important Notes</u></b>
 <ul>
  <li>This program has direct access to the database.  If you download an update from anywhere other than here, you take an increased chance of problems.
  <li>Any code posted here will be reviewed before being made available as part of the distribution.
