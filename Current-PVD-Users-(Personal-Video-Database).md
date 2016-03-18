@@ -1,6 +1,6 @@
 This project is a way for me to use my (Firebird) database in a more flexible way, regardless of the status of PVD.
 
-The firebird database will be supported as a legacy, but there are things that need to be changed.  
+The existing firebird database format will be supported as a legacy, but there are things that need to be changed.  
 
 Example 1 is the video resolution.  This is currently stored as "1024X768" as text.  When you sort or group by resolution, the order is incorrect.
 
