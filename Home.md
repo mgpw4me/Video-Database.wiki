@@ -5,7 +5,7 @@ A scripted, open source project to collect, store and display video information.
 
 <b><u>Features</u></b>
 <ul>
- <li>Vaporware - at the moment there's NOTHING.  I won't post anything until there is basic functionality:
+ <li>Vaporware - at the moment there's NOTHING.  I won't post any code until there is basic functionality:
   <ul>
    <li>Display database
    <li>Sort displays
