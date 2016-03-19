@@ -20,7 +20,7 @@ A scripted, open source project to collect, store and display video information.
 
 <b><u>Project Tools</u></b>
 <ul>
- <li>Civet-Web (or any other web-server; Mongoose & UWamp don't require an install)
+ <li>Civet-Web (or any other web-server; UWamp is pretty "big" (~50mb) but is stable and doesn't require an install).
  <li>PHP
  <li>JQuery
  <li>Firebird embedded database client
