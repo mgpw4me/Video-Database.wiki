@@ -23,7 +23,7 @@ A scripted, open source project to collect, store and display video information.
  <li>JQuery
  <li>Firebird embedded database client
   <ul>
-   <li>I'd like to support Sqllite and Mysql "someday" so people on various OS's would have better choices.
+   <li>I'd like to support Sqllite and Mysql (or the "public" version, Maria DB) "someday".
   </ul>
 </ul>
 
@@ -33,4 +33,5 @@ A scripted, open source project to collect, store and display video information.
  <li>Any code submitted to the project will be subject to my approval before being made available as part of the distribution.
  <li>Using a server, this program can execute system commands (access system files, rename, delete, etc.).  Again, be sure of your source.
  <li>The code is intended to run on your home computer, not on the internet.  The internet requires much more security than is provided by this program.  That said, you can run this code on the internet, to share with friends and family, but you need to put the code in a password protected directory so only the people you allow will have access.
+ <li>To date, I've only written a few small test cases (as proof of concept).  Actual coding has not begun at this point.  I will hold back until the code REQUIRES ME to write it.  That's how I'll know I have it "right".
 </ul>
