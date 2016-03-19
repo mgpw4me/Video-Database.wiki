@@ -10,6 +10,7 @@ A scripted, open source project to collect, store and display video information.
    <li>Display database
    <li>Sort displays
    <li>Edit / Import data
+   <li>Solid code base to build from
  </ul>
  <li>Zero install (download the VDOS files into a directory)
  <li>Run locally, from DVD or USB drive
