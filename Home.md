@@ -10,7 +10,7 @@ A scripted, open source project to collect, store and display video information.
    <li>Display database
    <li>Sort displays
    <li>Edit / Import data
-   <li>Solid code base to build from (ie. ability to control any of the above, and provide future enhancements without major changes).
+   <li>Solid code base to build from (ie. ability to control any of the above without programming, and provide future enhancements without major changes).
  </ul>
  <li>Zero install (download the VDOS files into a directory)
  <li>The (Civet) server can be configured as a service that starts with Windows, so it's always available from a browser BOOKMARK without starting the server.
