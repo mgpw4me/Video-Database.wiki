@@ -13,7 +13,7 @@ A scripted, open source project to collect, store and display video information.
    <li>Solid code base to build from
  </ul>
  <li>Zero install (download the VDOS files into a directory)
- <li>Run locally, from DVD or USB drive
+ <li>Run locally, from Network (probably requires configuration, to be investigated), DVD or USB drive
  <li>Use your default web browser
 </ul>
 
