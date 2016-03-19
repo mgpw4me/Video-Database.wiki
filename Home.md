@@ -27,8 +27,9 @@ A scripted, open source project to collect, store and display video information.
    <li>I'd like to support Sqllite and Mysql (or the "public" version, Maria DB) "someday".
   </ul>
  <li>Future
-  <ul>Mediainfo
-  <ul>FFMpeg
+  <ul>
+   <li>Mediainfo
+   <li>FFMpeg
  </ul>
 </ul>
 
