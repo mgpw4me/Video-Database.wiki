@@ -1,6 +1,6 @@
 This project is a way for me to use my (Firebird) database in a more flexible way, regardless of the status of PVD.
 
-The existing firebird database format will be supported as a legacy, but there are things that need to be changed.  
+The existing firebird database format will be supported as a legacy, but there are things that need to be changed.
 
 <b>Example 1</b> is the video resolution.  This is currently stored as "1024X768" as text.  When you sort or group by resolution, the sort order is incorrect.  "1024x768" will be displayed before "800x600".
 
@@ -13,3 +13,5 @@ The existing firebird database format will be supported as a legacy, but there a
 <b>Example 5</b> is the run time for a movie.  PVD overwrites the IMDB run time with the actual time of the main movie (see example 2).  Other video files are ADDED TO the runtime (assuming they are part of a playlist), and the original run time is lost.  Makes it difficult to know if you have the 'most complete' version of the movie, or what version you have.
 
 <b>Example 6</b> is a big issue for me.  Languages that have accent characters (umlauts or whatever) don't sort correctly.  'Carré Otis' should (in English) be "Carre Otis".  In other languages, it should be sorted to whatever is relevant to the language specified as the default.
+
+<b>Example 7</b> is a limitation in PVD for multi-user databases.  Every user has the same skin, seen / wish lists, and option settings.  Installing per user resolves some of the problems, but the shared database is (mostly) designed for a single user.
