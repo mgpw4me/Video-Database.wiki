@@ -16,4 +16,4 @@ The existing firebird database format will be supported as a legacy, but there a
 
 <b>Example 7</b> is a limitation in PVD for multi-user databases.  Every user has the same skin, seen / wish lists, and option settings.  Installing per user resolves some of the problems, but the shared database is (mostly) designed for a single user.
 
-<b>Example 8</b> User ratings.  Imdb and other sites just leave it to the user.  There isn't a form that you fill out and get a 'number'.  Quality of; acting in lead roles, supporting roles, cinematography, music, script, etc.  Simple idea, nobody has done it.
+<b>Example 8</b> User ratings.  Imdb and other sites just leave it to the user.  There isn't a form that you fill out and get a 'number'.  Quality of; acting in lead roles, supporting roles, cinematography, music, script, etc.  Simple idea, nobody has done it.  If you give CGI a '0' and script a '10', I'm good to watch it.
