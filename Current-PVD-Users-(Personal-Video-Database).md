@@ -15,3 +15,5 @@ The existing firebird database format will be supported as a legacy, but there a
 <b>Example 6</b> is a big issue for me.  Languages that have accent characters (umlauts or whatever) don't sort correctly.  'Carré Otis' should (in English) be "Carre Otis".  In other languages, it should be sorted to whatever is relevant to the language specified as the default.
 
 <b>Example 7</b> is a limitation in PVD for multi-user databases.  Every user has the same skin, seen / wish lists, and option settings.  Installing per user resolves some of the problems, but the shared database is (mostly) designed for a single user.
+
+<b>Example 8</b> User ratings.  Imdb and other sites just leave it to the user.  There isn't a form that you fill out and get a 'number'.  Quality of; acting in lead roles, supporting roles, cinematography, music, script, etc.  Simple idea, nobody has done it.  Might be a good PVD community 'thing'.
