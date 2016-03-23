@@ -16,4 +16,4 @@ The existing firebird database format will be supported as a legacy, but there a
 
 <b>Example 7</b> is a limitation in PVD for multi-user databases.  Every user has the same skin, seen / wish lists, and option settings.  Installing per user resolves some of the problems, but the shared database is (mostly) designed for a single user.
 
-<b>Example 8</b> User ratings.  Imdb and other sites just leave it to the user.  There isn't a form that you fill out and to get a 'number'.  Quality of; acting in lead roles, supporting roles, cinematography, music, script, violence rating, nudity rating, language rating, etc.  Simple idea, but nobody is doing it.
+<b>Example 8</b> User ratings.  Imdb and other sites just leave it to the user.  There isn't a form that you fill out to get a 'number'.  Quality of; acting in lead roles, supporting roles, cinematography, music, script, violence rating, nudity rating, language rating, etc.  Simple idea, but nobody is doing it.  Sub-ratings could be used to create custom viewing lists per user.  Per-user custom ratings would be the logical extension of this.
