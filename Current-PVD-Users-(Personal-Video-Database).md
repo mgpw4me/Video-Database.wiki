@@ -2,7 +2,7 @@ This project is a way for me to use my (Firebird) database in a more flexible wa
 
 The existing firebird database format will be supported as a legacy, but there are things that need to be changed.
 
-<b>NOTE:</b>  I'm not 'dumping' on PVD.  It's a great program...the program just hasn't been completed.
+<b>NOTE:</b>  I'm not 'dumping' on PVD.  It's a great program...the program just hasn't been completed.  The list below is just my way of keeping track of where things stand right now.
 <hr>
 <b>Example 1</b> is the video resolution.  This is currently stored as "1024X768" as text.  When you sort or group by resolution, the sort order is incorrect.  "1024x768" will be displayed before "800x600".
 
