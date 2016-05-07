@@ -3,7 +3,7 @@ This project is a way for me to use my (Firebird) database in a more flexible wa
 The existing firebird database format will be supported as a legacy, but there are things that need to be changed.
 
 <b>NOTE:</b>  I'm not 'dumping' on PVD.  It's a great program...the program just hasn't been completed.
-
+<hr>
 <b>Example 1</b> is the video resolution.  This is currently stored as "1024X768" as text.  When you sort or group by resolution, the sort order is incorrect.  "1024x768" will be displayed before "800x600".
 
 <b>Example 2</b> is the file information.  Each movie has only 1 file association and the first file is used to create the video and audio information.  If you have dvd extras, outtakes, trailers or different cuts (uncut, theatrical, director, etc.) that differ from the main movie, that information is not displayed per file, and the information is relevant only to the first file listed in the 'FILE PATH'.
